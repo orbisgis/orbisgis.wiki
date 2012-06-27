@@ -12,6 +12,9 @@ Welcome to the OrbisGIS Developer Wiki!
   * Downloads at http://www.orbisgis.org/download:index
   * Javadoc at http://javadoc.orbisgis.org/stable/3.0.2/
   * Available in the maven repository at http://repo.orbisgis.org
+ * Continuous Integration
+  * Jenkins server: http://jenkins.orbisgis.org
+  * Sonar server: http://sonar.orbisgis.org
 
 ## Building the sources ##
 To build OrbisGIS from source you need at least:
