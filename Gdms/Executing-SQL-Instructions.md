@@ -9,7 +9,8 @@ DataSourceFactory dsf = new DataSourceFactory();
 dsf.getSourceManager().register("myTable", new File("/home/toto/myFile.shp"));
 
 // get a datasource from a query
-DataSource ds = dsf.getDataSourceFromSQL("SELECT * FROM myTable WHERE myField = 'value';");
+DataSource ds = dsf.getDataSourceFromSQL(
+    "SELECT * FROM myTable WHERE myField = 'value';");
 ```
 
 By default the resulting source is read-only, as any other DataSource.

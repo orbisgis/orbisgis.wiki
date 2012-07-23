@@ -59,7 +59,7 @@ for (int i = 0; i < size; i++) {
 }
 
 ```
-getFieldValue needs two arguments : 
+```getFieldValue``` needs two arguments : 
   - The row index (line number).
   - The field index (column number).
 
@@ -161,10 +161,12 @@ ds.insertEmptyRow();
 ds.insertEmptyRowAt(18);
 
 // this adds a filled row at the end of the table
-ds.insertFilledRow(new Value[] {ValueFactory.createValue("a string"), ValueFactory.createValue(14.15E-2)});
+ds.insertFilledRow(new Value[] {ValueFactory.createValue("a string"), 
+    ValueFactory.createValue(14.15E-2)});
 
 // this adds a filled row at a specific index; the rows below are moved 1 index down
-ds.insertFilledRowAt(18, new Value[] {ValueFactory.createValue("another string"), ValueFactory.createValue(0.0001)});
+ds.insertFilledRowAt(18, new Value[] {ValueFactory.createValue("another string"),
+    ValueFactory.createValue(0.0001)});
 ```
  * delete a row
 
@@ -199,6 +201,7 @@ ds.addField("price", TypeFactory.SHORT);
 ds.removeField(2);
 ```
  * rename a column
+
 ```java
 // this changes the name of the 5th column to "the_column"
 ds.setFieldName(4, "the_column");
@@ -285,7 +288,8 @@ GDMS can be used to work with a Database Management System (DBMS) as well as wit
 final DataSourceFactory dsf = new DataSourceFactory();
 
 // let's create a DBSource describing the table we want to import.
-final DBSource source = new DBSource("myserver.mycompany.com", 5432, "mydb", "myuser", "mypassword", "mytable", "jdbc:postgresql");
+final DBSource source = new DBSource("myserver.mycompany.com", 5432, "mydb",
+    "myuser", "mypassword", "mytable", "jdbc:postgresql");
 
 // create a DataSource
 DataSource ds = dsf.getDataSource(source);
