@@ -1,5 +1,7 @@
  * [[Home]] - overview for developers
  * [[Using Gdms|Gdms Introduction]] - directly working with Gdms
+  * [[The DataSource API|DataSource Manipulation]] - using data sources
+  * [[Executing SQL|Executing SQL Instructions]] - using SQL
  * [[Dependencies & Licenses]] - list dependencies and their licenses
  * [[OrbisGIS 4.0 Internals]] - internal docs
 
