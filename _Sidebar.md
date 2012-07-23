@@ -2,6 +2,7 @@
  * [[Gdms Introduction]] - working with Gdms
  * [[Dependencies & Licenses]] - list dependencies and their licenses
  * [[OrbisGIS 4.0 Internals]] - internal docs
+
 External links:
  * [Gdms SQL Reference](http://doc.orbisgis.org/en:4.0:sqllanguage:start) - documentation for Gdms SQL
  * [User Documentation (v3.0)](http://doc.orbisgis.org/en:3.0:start) - OrbisGIS v3 user docs
