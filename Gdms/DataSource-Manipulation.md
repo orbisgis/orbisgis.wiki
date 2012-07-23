@@ -59,7 +59,7 @@ for (int i = 0; i < size; i++) {
 }
 
 ```
-```getFieldValue``` needs two arguments : 
+The ```getFieldValue``` method needs two arguments : 
   - The row index (line number).
   - The field index (column number).
 
