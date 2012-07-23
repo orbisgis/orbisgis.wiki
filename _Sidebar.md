@@ -1,5 +1,5 @@
  * [[Home]] - overview for developers
- * [[Gdms Introduction]] - working with Gdms
+ * [[Using Gdms|Gdms Introduction]] - directly working with Gdms
  * [[Dependencies & Licenses]] - list dependencies and their licenses
  * [[OrbisGIS 4.0 Internals]] - internal docs
 
