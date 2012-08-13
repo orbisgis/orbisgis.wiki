@@ -142,7 +142,7 @@ ds.commit();
 ds.close();
 ```
 
-## What can be chaned in a DataSource?
+## What can be changed in a DataSource?
 
 A ```DataSource``` opened in edition allows both the manipulation:
  - of the data
