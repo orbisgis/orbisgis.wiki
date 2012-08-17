@@ -20,7 +20,7 @@ Welcome to the OrbisGIS Developer Wiki!
 OrbisGIS has several dependencies. See [Dependencies & Licenses](Dependencies-&-Licenses) for the full list and their licenses.
 ## Building the sources ##
 To build OrbisGIS from source you need at least:
- * Maven 2
+ * Maven 3
  * JDK6 (Oracle or OpenJDK/IcedTea)
 
 _Note: the sources also build with JDK 7 (both Oracle and OpenJDK) and Maven 3 is supported_
