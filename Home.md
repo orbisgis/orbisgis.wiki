@@ -23,7 +23,7 @@ To build OrbisGIS from source you need at least:
  * Maven 3
  * JDK6 (Oracle or OpenJDK/IcedTea)
 
-_Note: the sources also build with JDK 7 (both Oracle and OpenJDK) and Maven 3 is supported_
+_Note: the sources also build with JDK 7 (both Oracle and OpenJDK)_
 
 To build and run the test suites do:
 ```
