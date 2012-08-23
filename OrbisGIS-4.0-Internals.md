@@ -2,6 +2,12 @@ This page lists some "internal" topics regarding OrbisGIS 4.0 ([Monomap version]
 This can be use to better understand how the UI of OrbisGIS works and how to extend it.
 
 *Note that this page is a work in progress.*
+# Debugging mode
+
+To show the debug log in OrbisGIS the following parameter must be added in the java command line
+```bash
+java -jar orbisgis.jar -debug
+```
 
 # The Editor system
 OrbisGIS is composed of several components called *Editors*. These can be, for example, a Map Context (that handles and displays the map) or a Table (that lists the content of a table).
