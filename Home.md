@@ -41,3 +41,15 @@ To run OrbisGIS from the sources, use the maven ```exec``` plugin in ```orbisgis
 cd orbisgis-ui/
 mvn exec:exec
 ```
+
+## Building the single jar with dependencies in it ##
+
+To build a single jar that contains both the dependencies and the application, you proceed as follow :
+
+ - Go besides the parent pom of the project
+ - Run ```mvn clean install```. That will generate all the jars for the current version of your sources
+ - Enter in the ```orbisgis-ui``` (or orbisgis-view, depending on your branch) folder
+ - Run ```mvn package assembly:single```
+ - You can find the generated jar in the target folder
+
+This procedure (particularly the last call to maven) is a consequence of the way the assembly plugin works. You can find more informations in the assembly documentation, more accurately [here](http://maven.apache.org/plugins/maven-assembly-plugin/assembly.html#class_dependencySet)
