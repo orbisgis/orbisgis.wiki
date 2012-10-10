@@ -41,6 +41,10 @@ To run OrbisGIS from the sources, use the maven ```exec``` plugin in ```orbisgis
 cd orbisgis-ui/
 mvn exec:exec
 ```
+You can even launch the project in debug mode with a call close to this :
+```
+mvn exec:exec -Dexec.executable="java" -Dexec.args="-classpath %classpath -Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=n,address=6666 org.orbisgis.view.main.Main"
+```
 
 ## Building the single jar with dependencies in it ##
 
