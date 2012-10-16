@@ -42,6 +42,14 @@ private void openMapContext(MapContext mapContext,File documentPath) {
 OrbisGIS 4.0 use the [​gettext-commons](http://code.google.com/p/gettext-commons/) library to easily internationalize the UI text as well as all error messages. 
 
 See the [official tutorial](http://code.google.com/p/gettext-commons/wiki/Tutorial) for how to use it.
+If the converted string contain the following character ' then it must be escaped using another ' before.
+## Ex :
+
+```po
+#: src/name.c:36
+msgid "My name is {0}.\n"
+msgstr "Je m''appelle {0}.\n" 
+```
 
 # Event System
 OrbisGIS 4.0 Core provides some classes that allows UI developers to quickly add listeners to their components with a robust management of listener calls.
