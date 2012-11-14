@@ -23,3 +23,5 @@ BundleContext methods allow a bundle to:
 *     Create File objects for files in a persistent storage area provided for the bundle by the Framework. 
 
 There is one BundleContext by Bundle, and an instance of BundleContext can only be used between the call of start and stop methods of its Bundle.
+# OrbisGIS Core Host
+[Embedding the Felix Framework](http://felix.apache.org/site/apache-felix-framework-launching-and-embedding.html#ApacheFelixFrameworkLaunchingandEmbedding-EmbeddingtheFelixFramework)
