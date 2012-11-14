@@ -25,3 +25,6 @@ BundleContext methods allow a bundle to:
 There is one BundleContext by Bundle, and an instance of BundleContext can only be used between the call of start and stop methods of its Bundle.
 # OrbisGIS Core Host
 [Embedding the Felix Framework](http://felix.apache.org/site/apache-felix-framework-launching-and-embedding.html#ApacheFelixFrameworkLaunchingandEmbedding-EmbeddingtheFelixFramework)
+# Maven and Apache Felix
+A maven plugin can automatically create the necessary metadata. Thanks to this plug-in you just have to write your java files + java activator and the maven POM.xml, that all !
+[Apache Felix Maven Bundle Plugin](http://felix.apache.org/site/apache-felix-maven-bundle-plugin-bnd.html)
