@@ -237,4 +237,15 @@ To add a new minimal bundle the dist maven project have to copy the bundle Jar i
 
 The scope provided means that the dependency will be given at runtime.
 
+To load this Jar while start-up a reference to this bundle must be added :
 
+orbisgis-view/src/main/java/org/orbisgis/view/main/bundles/BundleFromResources.java
+```java
+public class BundleFromResources {
+        private static final BundleReference[] PROVIDED_BUNDLES = {
+                new BundleReference("org.apache.felix.shell"),
+                new BundleReference("orbisgis-oshell"),
+        };
+}
+```
+Add your bundle in this list.
