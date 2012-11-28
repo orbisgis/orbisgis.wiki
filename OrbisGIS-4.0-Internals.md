@@ -215,3 +215,45 @@ public class EventTargetSample {
          );
       }
 ```
+# Embed OSGI Bundles
+OrbisGIS start with a minimal set of bundles. Theses bundles are stored in the assembly jar created by orbisgis-dist. On OrbisGIS start, theses stored bundles are copied into the plug-in cache folder.
+
+## Add Built-in bundle
+To add a new minimal bundle the dist maven project have to copy the bundle Jar into the Jar assembly. To do this, add the 'provided' dependency :
+
+/orbisgis-dist/pom.xml
+```xml
+<project>
+        <dependencies>
+                <dependency>
+                  <groupId>org.apache.felix</groupId>
+                  <artifactId>org.apache.felix.shell</artifactId>
+                  <version>1.5.0-SNAPSHOT</version>
+		  <scope>provided</scope>
+                </dependency>
+        </dependencies>
+</project>
+```
+
+The scope provided means that the dependency will be given at runtime.
+
+A maven plug-in configuration have to be edited to add this new bundle, add the artifact id to the **includeArtifactIds** node, separated by comma :
+/orbisgis-dist/pom.xml
+```xml
+<project>
+        <build>
+                <plugins>
+			<plugin>
+                            <executions>
+                                <execution>
+                                    <configuration>
+                                        <includeArtifactIds>org.apache.felix.shell</includeArtifactIds>
+                                    </configuration>
+                                </execution>
+                            </executions>
+                        </plugin>
+                </plugins>
+        </build>  
+</project>
+```
+
