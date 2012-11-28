@@ -237,23 +237,4 @@ To add a new minimal bundle the dist maven project have to copy the bundle Jar i
 
 The scope provided means that the dependency will be given at runtime.
 
-A maven plug-in configuration have to be edited to add this new bundle, add the artifact id to the **includeArtifactIds** node, separated by comma :
-/orbisgis-dist/pom.xml
-```xml
-<project>
-        <build>
-                <plugins>
-			<plugin>
-                            <executions>
-                                <execution>
-                                    <configuration>
-                                        <includeArtifactIds>org.apache.felix.shell</includeArtifactIds>
-                                    </configuration>
-                                </execution>
-                            </executions>
-                        </plugin>
-                </plugins>
-        </build>  
-</project>
-```
 
