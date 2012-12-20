@@ -7,6 +7,7 @@
  * [[OrbisGIS plugin system]] - Plug-in overview
    * [[About OSGI plugins]] - OSGi introduction
    * [[Create your plugin in for OrbisGIS 4.0]] - Tutorial
+   * [[Resolve dependency of your plugin]] - Dependency problems
 External links:
  * [Gdms SQL Reference](http://doc.orbisgis.org/en:4.0:sqllanguage:start) - documentation for Gdms SQL
  * [User Documentation (v3.0)](http://doc.orbisgis.org/en:3.0:start) - OrbisGIS v3 user docs
