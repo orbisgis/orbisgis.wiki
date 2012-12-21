@@ -1,4 +1,4 @@
- * [[Home]] - Overview for developers
+ * [[Home]] - Developer's overview
  * [[Using Gdms|Gdms Introduction]] - Working directly with Gdms
   * [[The DataSource API|DataSource Manipulation]] - Using data sources
   * [[Executing SQL|Executing SQL Instructions]] - Using SQL
