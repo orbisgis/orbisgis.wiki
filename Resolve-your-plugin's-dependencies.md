@@ -1,4 +1,4 @@
-When your try to start your plugin you may get the following error message :
+When your try to start your plugin you may get the following error message:
 ```
 osgi> start myplugin.jar
 Unsatisfied requirement(s):
@@ -23,7 +23,7 @@ You can deploy your own repository using the default Maven folder by calling the
 ```
 mvn install org.apache.felix:maven-bundle-plugin:2.3.7:install
 ```
-Or define a special folder to store your plugins :
+Alternatively, you can define a special folder to store your plugins:
 ```
 mvn install org.apache.felix:maven-bundle-plugin:2.3.7:install org.apache.felix:maven-bundle-plugin:2.3.7:deploy org.apache.felix:maven-bundle-plugin:2.3.7:remote-clean -DpomFile=pom.xml -Durl=file:///home/user/myOBR -DobrRepository=home/user/myOBR/repository.xml -DaltDeploymentRepository=default::default::file://home/user/myOBR -DremoteOBR=file://home/user/myOBR
 ```
