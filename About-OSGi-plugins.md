@@ -1,6 +1,6 @@
-OrbisGIS 4.0 uses the [Apache Felix](http://felix.apache.org/) implementation of the OSGi framework to manage the plugin system.
+OrbisGIS 4.0 uses the [Apache Felix](http://felix.apache.org/) implementation of the [OSGi](http://www.osgi.org/Main/HomePage) (Open Services Gateway initiative) framework to run optional software components via a plugin system. Theses components can be loaded, updated and removed while OrbisGIS is running.
 
-# Main OSGI components
+# Main OSGi components
 
 ## [BundleActivator](http://www.osgi.org/javadoc/r4v43/core/org/osgi/framework/BundleActivator.html)
 A [`Bundle`](http://www.osgi.org/javadoc/r4v43/core/org/osgi/framework/Bundle.html) is the OSGi term for an OSGi framework component. A bundle is simply a JAR file containing a manifest and some combination of Java classes, embedded JAR files, native code, and resources. The [`BundleActivator`](http://www.osgi.org/javadoc/r4v43/core/org/osgi/framework/BundleActivator.html) is the entry point for exposing provided services. This interface contains [`start`](http://www.osgi.org/javadoc/r4v43/core/org/osgi/framework/BundleActivator.html#start(org.osgi.framework.BundleContext) and [`stop`](http://www.osgi.org/javadoc/r4v43/core/org/osgi/framework/BundleActivator.html#stop(org.osgi.framework.BundleContext) methods with an instance of [`BundleContext`](http://www.osgi.org/javadoc/r4v43/core/org/osgi/framework/BundleContext.html) as a parameter.
@@ -22,7 +22,8 @@ The context is used to grant access to other methods so that this bundle can int
 There is exactly one `BundleContext` per `Bundle`, and an instance of `BundleContext` can only be used between calling the `start` and `stop` methods of its `Bundle`.
 
 # OrbisGIS Core Host
-[Embedding the Felix Framework](http://felix.apache.org/site/apache-felix-framework-launching-and-embedding.html#ApacheFelixFrameworkLaunchingandEmbedding-EmbeddingtheFelixFramework)
+See [Embedding the Felix Framework](http://felix.apache.org/site/apache-felix-framework-launching-and-embedding.html#ApacheFelixFrameworkLaunchingandEmbedding-EmbeddingtheFelixFramework).
+
 # Maven and Apache Felix
 The [Apache Felix Maven Bundle Plugin](http://felix.apache.org/site/apache-felix-maven-bundle-plugin-bnd.html) can automatically create the necessary metadata. All you have to do is simply write your Java files, the Java activator and the Maven POM.xml. Simple!
 
@@ -31,4 +32,4 @@ See this [example](https://svn.apache.org/repos/asf/felix/trunk/bundleplugin/src
 
 The default location is `file:///home/user/.m2/repository/repository.xml`.
 
-See the [OrbisGIS web plugin repository](http://plugins.orbisgis.org/repository.xml). 
+See the OrbisGIS web plugin repository [XML file](http://plugins.orbisgis.org/repository.xml). 
