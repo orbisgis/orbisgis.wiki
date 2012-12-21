@@ -6,7 +6,7 @@
  * [[OrbisGIS 4.0 Internals]] - Internal docs
  * [[OrbisGIS plugin system]] - Plugin overview
    * [[About OSGI plugins]] - Introduction to OSGi
-   * [[Create your plugin in for OrbisGIS 4.0]] - Step-by-step tutorial
+   * [[Create your plugin for OrbisGIS 4.0]] - Step-by-step tutorial
    * [[Resolve your plugin's dependencies]] - Solving dependency problems
 
 External links:
