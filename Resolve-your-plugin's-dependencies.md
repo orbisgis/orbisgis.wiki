@@ -11,6 +11,8 @@ OSGi will not let you resolve a bundle if one of your imported packages is not f
 
 The clean way to fix this error is to install the bundle that exports the missing package.
 
+A bundle could be already installed but not with the same version as yours, you can fix it by deploying the other version also, or update your dependency by using the same dependency version (inferior than 0.7.4 in sample).
+
 # Deploy third party bundles
 
 ## Dependencies that handle OSGi
