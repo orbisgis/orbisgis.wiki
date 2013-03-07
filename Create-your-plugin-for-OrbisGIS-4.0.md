@@ -20,7 +20,50 @@ Choose a number or apply filter (format: [groupId:]artifactId, case sensitive co
 1. The computation core, without no dependency on OrbisGIS
 2. The bridge between your computation core and OrbisGIS features
 
-## 2. OrbisGIS View API
+## 1. Create your project using NetBeans
+
+Download and Install NetBeans version >= 7.3
+
+Run NetBeans then click on the Services tab, then add a new maven repository :
+
+![Add a maven repository](images/archetype_add_repo.png)
+![Add a maven repository](images/archetype_add_repo2.png)
+
+Right click on the OrbisGIS repository then update index.
+
+Create a new project using the "Maven project from archetype"
+
+![New project](images/archetype.png)
+![Project from archetype](images/archetype2.png)
+
+Type OrbisGIS in the search bar to filter archetypes, then select osgi-sql archetype. Click next.
+
+![Select osgi-sql archetype](images/archetype3.png)
+
+Fill the field with you plugin name and organisation package.
+
+![Enter plugin name](images/archetype4.png)
+
+Clean and build the new project.
+
+![Build default plugin](images/archetype5.png)
+
+Open OrbisGIS then open the plugin manager.
+
+![Open plug-in manager](images/archetype7.png)
+
+Click on the bottom left button to add a plugin from the disk. Select the builded jar in your project target sub-directory.
+
+![Browse disk](images/archetype6.png)
+
+Then select it and Start.
+
+A new SQL function has been added named PL_LOG10(), you can see it in the SQL console panel :
+
+![New SQL function](images/archetype8.png)
+
+
+## OrbisGIS View API
 The project OrbisGIS View API expose interfaces in order to customize through bundles the user interface features.
 
 To add new buttons, menu items and tool bars to OrbisGIS you must implement one of the ActionFactoryService interface. Then register it on your bundle activator.
