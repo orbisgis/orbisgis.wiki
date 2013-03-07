@@ -2,10 +2,8 @@ Welcome to the OrbisGIS Developer Wiki!
 
 ## Downloads and links ##
  * Latest version (4.0-SNAPSHOT built nightly)
-  * [Executable jar packaged with all dependencies](http://www.orbisgis.org/store/releases/orbisgis-ui-4.0-SNAPSHOT-jar-with-dependencies.jar)
-  * [Zip file with dependencies and launch scripts](http://www.orbisgis.org/store/releases/orbisgis-ui-4.0-SNAPSHOT-bin.zip)
-  * [JNLP launcher](http://www.orbisgis.org/store/releases/orbisgis-4.0-SNAPSHOT/launch.jnlp)
-  * [Source zip](http://www.orbisgis.org/store/releases/orbisgis-ui-4.0-SNAPSHOT-project.zip)
+  * [Zip file with dependencies and launch scripts](http://www.orbisgis.org/store/releases/orbisgis-dist-4.0-SNAPSHOT-bin.zip)
+  * [Source zip](http://www.orbisgis.org/store/releases/orbisgis-dist-4.0-SNAPSHOT-project.zip)
   * [Javadoc](http://javadoc.orbisgis.org/latest/)
   * Available in the [OrbisGIS Maven repository](http://repo.orbisgis.org)
  * Last stable version (3.0.2):
