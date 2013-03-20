@@ -249,3 +249,24 @@ public class BundleFromResources {
 }
 ```
 Add your bundle in this list.
+
+# Dynamic Pop-up menu, toolbar
+The class ActionCommands can manage a list of swing Actions in order to create dynamically all kin of menu.
+When you create a panel that provide menu, you can use an instance of ActionCommands in order to build your menu from a list of Actions.
+## Using same actions with the DockingPanel toolbar
+You can link an instance of the ActionCommands with the DockingPanelParameters Actions by using a property listener :
+```java
+actionCommands.addPropertyChangeListener(
+                        new ActionDockingListener(dockingPanelParameters));
+```
+## Menu extension point (OSGi)
+You can use later this class in order to plug external actions using the MenuItemServiceTracker. You have to define two interfaces to doing that :
+- A TargetComponent, seen by plugged Actions in order to do something when the user click on the Action button.
+- An interface that extends the ActionFactoryService in order to identify the tracked factories, you can add built-ins Action Menu Id in this interface to let external plug-in insert their actions at the right place.
+
+```
+actionTracker = new MenuItemServiceTracker<MyTargetComponent, MyActionFactoryService>(bundleContext,MyActionFactoryService.class,actionCommands,myTargetComponent);
+actionTracker.open(); //begin the track
+```
+Do not forget to close the tracker when your frame (target component) is no longer used.
+                
