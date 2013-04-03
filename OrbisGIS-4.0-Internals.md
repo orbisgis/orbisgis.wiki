@@ -272,4 +272,4 @@ Do not forget to close the tracker when your frame (target component) is no long
                 
 ## Action extra properties
 
-Extra properties of Action are written in the ActionTools class. This extra properties are used by ActionCommands and docking system to show buttons,menu items and toolbars.
+Extra properties of Action are written in the [ActionTools](http://javadoc.orbisgis.org/latest/org/orbisgis/view/components/actions/ActionTools.html) class. This extra properties are used by [ActionCommands](http://javadoc.orbisgis.org/latest/org/orbisgis/view/components/actions/ActionCommands.html) and docking system to show buttons,menu items and toolbars.
