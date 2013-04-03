@@ -270,3 +270,6 @@ actionTracker.open(); //begin the track
 ```
 Do not forget to close the tracker when your frame (target component) is no longer used.
                 
+## Action extra properties
+
+Extra properties of Action are written in the ActionTools class. This extra properties are used by ActionCommands and docking system to show buttons,menu items and toolbars.
