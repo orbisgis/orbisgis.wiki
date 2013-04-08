@@ -50,7 +50,11 @@ If the converted string contain the following character ' then it must be escape
 msgid "My name is {0}.\n"
 msgstr "Je m''appelle {0}.\n" 
 ```
-
+## Run OrbisGIS
+You can override the locale system settings in order to show OrbisGIS in other language, you have to add the following parameters :
+```shell
+java -Xmx1024M -Duser.language=en -Duser.country=US -jar orbisgis-dist-4.0-SNAPSHOT.jar $*
+```
 # Event System
 OrbisGIS 4.0 Core provides some classes that allows UI developers to quickly add listeners to their components with a robust management of listener calls.
 
