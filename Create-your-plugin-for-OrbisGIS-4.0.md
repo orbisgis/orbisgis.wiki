@@ -92,5 +92,9 @@ java -Xdebug -Xrunjdwp:transport=dt_socket,server=y,address=6666 -Xmx1024M -jar 
 In NetBeans attach to the debug server you just started:
 
  ![NetBeans remote debug](images/debug1.png)
+ ![NetBeans remote debug](images/debug2.png)
 
 Load your plugin in OrbisGIS (from your target folder). You will be able to set breakpoint in NetBeans and debug line by line.
+
+
+ ![NetBeans remote debug](images/debug3.png)
