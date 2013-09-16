@@ -81,3 +81,16 @@ To add new buttons, menu items and tool bars to OrbisGIS you must implement one 
 
 ### Menu bar
 * org.orbisgis.view.main.frames.ext.MainFrameAction
+
+# Debugging your plug-in
+Close OrbisGIS then edit the run.sh of OrbisGIS in order to use this command line:
+
+```bsh
+java -Xdebug -Xrunjdwp:transport=dt_socket,server=y,address=6666 -Xmx1024M -jar orbisgis-dist-4.0-SNAPSHOT.jar $*
+```
+
+In NetBeans attach to the debug server you just started:
+
+ ![NetBeans remote debug](images/debug1.png)
+
+Load your plugin in OrbisGIS (from your target folder). You will be able to set breakpoint in NetBeans and debug line by line.
