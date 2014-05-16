@@ -23,6 +23,14 @@ Version 4.1.0
   - [ ] Add row
   - [ ] Auto-refresh when table is updated
   - [ ] Set visible if user try to open again the table editor
+- [ ] OSGi
+  - [x] Bundle of JDBC controllers (Name core-jdbc)
+  - [x] Bundle of Map Context and Renderer (name core-map)
+  - [x] Bundle of Map Export (name core-export)
+  - [ ] Bundle of SQL Editor
+  - [ ] Bundle of Table Editor
+  - [x] Bundle of Map editor
+  - [x] Bundle of Toc
 
 Version 4.0.0
 - [x] GDMS 2
