@@ -61,5 +61,5 @@ Configure ~/.m2/settings.xml with nexus account
 
 Launch
 ```bsh
-clean source:jar install deploy -P orbisgis-release
+mvn clean source:jar install deploy -P orbisgis-release
 ```
