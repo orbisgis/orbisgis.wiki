@@ -54,3 +54,12 @@ Then go to **Staging repositories**
 Find orgorbisgis Repository.
 
 Check Java version and if there is javadoc and sources. Then click on **Close** button. When close is done. Click on **Release** button.
+
+## Release on nexus.orbisgis.org
+
+Configure ~/.m2/settings.xml with nexus account
+
+Launch
+```bsh
+clean source:jar install deploy -P orbisgis-release
+```
