@@ -35,7 +35,7 @@ GPG Passphase: ***************
 Then you have to push the current branch to your repository then create a Pull Request. Next step can only be done if the Pull Request is merged.
 
 ```bash
-mvn fetch --all -p
+git fetch --all -p
 git push irstv --tags
 mvn release:perform
 ```
