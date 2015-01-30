@@ -36,7 +36,7 @@ Then you have to push the current branch to your repository then create a Pull R
 
 ```bash
 git fetch --all -p
-git push irstv --tags
+git push nicolas-f prepare_release:prepare_release --tags
 mvn release:perform
 ```
 ## Publish release version when tag is already created
