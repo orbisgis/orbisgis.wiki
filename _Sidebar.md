@@ -6,4 +6,4 @@
    * [[Resolve your plugin's dependencies]] - Solving dependency problems
 
 External links:
- * [Old User Documentation](http://doc.orbisgis.org) - OrbisGIS user docs
+ * [Old User Documentation](http://doc.orbisgis.org)
