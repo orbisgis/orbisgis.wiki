@@ -6,5 +6,4 @@
    * [[Resolve your plugin's dependencies]] - Solving dependency problems
 
 External links:
- * [Gdms SQL Reference](http://doc.orbisgis.org/en:4.0:sqllanguage:start) - Gdms SQL docs
- * [User Documentation (v3.0)](http://doc.orbisgis.org/en:3.0:start) - OrbisGIS v3 user docs
+ * [Old User Documentation](http://doc.orbisgis.org) - OrbisGIS user docs
