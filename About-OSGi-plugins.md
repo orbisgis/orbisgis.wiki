@@ -1,4 +1,4 @@
-OrbisGIS 4.0 uses the [Apache Felix](http://felix.apache.org/) implementation of the [OSGi](http://www.osgi.org/Main/HomePage) (Open Services Gateway initiative) framework to run optional software components via a plugin system. Theses components can be loaded, updated and removed while OrbisGIS is running.
+OrbisGIS 5.X uses the [Apache Felix](http://felix.apache.org/) implementation of the [OSGi](http://www.osgi.org/Main/HomePage) (Open Services Gateway initiative) framework to run optional software components via a plugin system. Theses components can be loaded, updated and removed while OrbisGIS is running.
 
 # Main OSGi components
 
