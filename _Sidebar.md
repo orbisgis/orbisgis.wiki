@@ -1,5 +1,4 @@
  * [[Home]] - Developer's overview
- * [[Dependencies & Licenses]]
  * [[OrbisGIS 4.0 Internals]] - Internal docs
  * [[OrbisGIS plugin system]] - Plugin overview
    * [[About OSGI plugins]] - Introduction to OSGi
