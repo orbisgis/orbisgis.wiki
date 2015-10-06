@@ -75,7 +75,7 @@ mvn exec:exec
 ```
 You can even launch the project in debug mode with a call close to this :
 ```
-mvn exec:exec -Dexec.executable="java" -Dexec.args="-classpath %classpath -Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=n,address=6666 org.orbisgis.framework.Main.main"
+mvn clean install exec:exec -Dexec.args="-classpath %classpath -Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=n,address=6666 org.orbisgis.framework.Main --nofailmode"
 ```
 
 ## Building the single jar with dependencies in it ##
