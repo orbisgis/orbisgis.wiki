@@ -16,4 +16,4 @@ sql.eachRow("SELECT * FROM TEST") { row ->
 ```
 
 Tutorial groovy sql:
-http://groovy.codehaus.org/Tutorial+6+-+Groovy+SQL
+http://docs.groovy-lang.org/latest/html/documentation/#_interacting_with_a_sql_database
