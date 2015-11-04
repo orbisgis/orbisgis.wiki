@@ -1,6 +1,6 @@
 Welcome to the OrbisGIS Wiki!
 
-GeoServer maintains a Wiki to collect documentation for developers.
+OrbisGIS maintains a Wiki to collect documentation for developers.
 
 
 ## Downloads and links ##
