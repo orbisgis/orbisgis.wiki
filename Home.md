@@ -61,15 +61,5 @@ OrbisGIS is a multi-module project. The activation chain of modules and services
 | rsyntax-osgi             | Wrap rsyntax for OSGi compatibility                                                                                                     |
 | orbistoolbox             | OrbisGIS toolbox and WPS                                                                                                                |
 
-## Running OrbisGIS from the Sources ##
-To run OrbisGIS from the sources, use the maven ```exec``` plugin in ```orbisgis-dist```:
-```
-cd orbisgis-dist/
-mvn exec:exec
-```
-You can even launch the project in debug mode with a call close to this :
-```
-mvn clean install exec:exec -Dexec.args="-classpath %classpath -Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=n,address=6666 org.orbisgis.framework.Main --nofailmode"
-```
 
 
