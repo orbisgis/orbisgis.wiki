@@ -16,16 +16,7 @@ OrbisGIS maintains a Wiki to collect documentation for developers.
 
 TODO publish `mvn site` url. [Aggregate_Reports](https://maven.apache.org/plugins/maven-site-plugin/examples/multimodule.html#Aggregate_Reports)
 
-## Building the sources ##
-To build OrbisGIS from source you need at least:
- * Maven 3
- * JDK7 (Oracle or OpenJDK/IcedTea)
- * Internet connection
 
-To build and run the test suites do:
-```
-mvn clean install
-```
 ## Repository layout ##
 
 OrbisGIS is a multi-module project. The activation chain of modules and services are automatically computed by OSGi wiring and declarative services.
@@ -81,14 +72,4 @@ You can even launch the project in debug mode with a call close to this :
 mvn clean install exec:exec -Dexec.args="-classpath %classpath -Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=n,address=6666 org.orbisgis.framework.Main --nofailmode"
 ```
 
-## Building the single jar with dependencies in it ##
 
-To build a single jar that contains both the dependencies and the application, you proceed as follow :
-
- - Go besides the parent pom of the project
- - Run ```mvn clean install ```. That will generate all the jars for the current version of your sources
- - Enter in the ```orbisgis-dist```
- - Run ```mvn package assembly:single```
- - You can find the generated zip file in the target folder
-
-This procedure (particularly the last call to maven) is a consequence of the way the assembly plugin works. You can find more informations in the assembly documentation, more accurately [here](http://maven.apache.org/plugins/maven-assembly-plugin/assembly.html#class_dependencySet)
