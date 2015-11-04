@@ -12,9 +12,5 @@ OrbisGIS maintains a Wiki to collect documentation for developers.
   * [Jenkins server](http://jenkins.orbisgis.org)
   * [Travis](https://travis-ci.org/orbisgis/orbisgis)
 
-## Dependencies
-
-TODO publish `mvn site` url. [Aggregate_Reports](https://maven.apache.org/plugins/maven-site-plugin/examples/multimodule.html#Aggregate_Reports)
-
 
 
