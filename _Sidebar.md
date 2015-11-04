@@ -1,3 +1,3 @@
 
 External links:
- * [Old User Documentation](http://doc.orbisgis.org)
+ * [User Documentation](http://doc.orbisgis.org)
