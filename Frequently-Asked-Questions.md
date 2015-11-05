@@ -14,7 +14,7 @@ Below is an example to use OrbisGIS with 1024 mo.
 
 If you are using the jar with all dependencies, run it with :
 
-```java
+```
 java -jar -Xmx1024m orbisgis_jar_name.jar
 ```
 
