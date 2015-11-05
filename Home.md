@@ -17,5 +17,24 @@ For former user docs, please consult the [support section](http:///www.orbisgis.
   * [Jenkins server](http://jenkins.orbisgis.org)
   * [Travis](https://travis-ci.org/orbisgis/orbisgis)
 
+#### Some caracteristics
+
+- Registered date : 22/12/2007
+- Langage of development : 100% Java
+- Licence : GPL v3
+- Supported OS : Linux, Windows and iOS
+- Installation requirement : at least Java 7
 
 
+##### Releases
+- 5.1 (Molene)
+- 4.0 (La Rochelle)
+- 3.0.1 (Barcelona): April 2011
+- 3.0 (Barcelona): January 2011
+- 3.0 beta (Barcelona): July 2010
+- 2.2.0 (Paris): December 2009
+- 2.1.0 (Vienne): June 2009
+- 2.0.0 (Ostrava): January 2009
+- 1.2.0 (Naoned) : August 2008
+- 1.1.0 (Boston) : July 2008
+- 1.0.0 (Girona) : June 2008
