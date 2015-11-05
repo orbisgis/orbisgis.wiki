@@ -5,11 +5,6 @@ Your query may produce large temporary tables. In order to resize your database 
 SHUTDOWN DEFRAG;
 ```
 
-#### There is missing windows or features when I start OrbisGIS
-
-Some cached libraries may be in conflict. Launch safemode shortcut just one time in order to to clean the cached libraries and configurations. You will loose all downloaded plugins.
-
-
 #### How to increase the JVM memory size ?
 
 To increase your JVM memory size, you must change the -Xmx memory value.
@@ -27,3 +22,7 @@ or modify the .sh file for Linux or the .bat for Windows :
 ```
 java -Xmx1024M -jar orbisgis_jar_name.jar $*
 ```
+
+#### There is missing windows or features when I start OrbisGIS
+
+Some cached libraries may be in conflict. Launch safemode shortcut *(orbisgis_safemode.sh)* just one time in order to to clean the cached libraries and configurations. You will loose all downloaded plugins.
