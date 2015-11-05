@@ -22,7 +22,7 @@ If you are using the jar with all dependencies, run it with :
 java -jar -Xmx1024m orbisgis_jar_name.jar
 ```
 
-or modify the .sh fil for Linux or the .bat for Windows :
+or modify the .sh file for Linux or the .bat for Windows :
 
 ```
 java -Xmx1024M -jar orbisgis_jar_name.jar $*
