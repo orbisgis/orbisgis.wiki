@@ -1,7 +1,8 @@
 #### (H2GIS) My workspace folder is large, how to reduce the size ?
 
 Your query may produce large temporary tables. In order to resize your database file you can call the following SQL request:
-```sql
+
+```mysql
 SHUTDOWN DEFRAG;
 ```
 
