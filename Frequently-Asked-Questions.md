@@ -2,7 +2,7 @@
 
 Your query may produce large temporary tables. In order to resize your database file you can call the following SQL request:
 
-```mysql
+```sql
 SHUTDOWN DEFRAG;
 ```
 
@@ -14,7 +14,7 @@ Below is an example to use OrbisGIS with 1024 mo.
 
 If you are using the jar with all dependencies, run it with :
 
-```
+```sh
 java -jar -Xmx1024m orbisgis_jar_name.jar
 ```
 
