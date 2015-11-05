@@ -4,7 +4,8 @@ This wiki is mainly used to collect documentation for developers.
 
 ##### User documentation
 The latest user documentation is available at [http://doc.orbisgis.org](http://doc.orbisgis.org).
-For previous user doc, please consult the [support section](http:///www.orbisgis.org/index.html#support) in the official OrbisGIS's website.
+
+For former user docs, please consult the [support section](http:///www.orbisgis.org/index.html#support) in the official OrbisGIS's website.
 
 ##### Downloads and links
 
