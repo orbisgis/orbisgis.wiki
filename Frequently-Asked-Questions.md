@@ -11,16 +11,19 @@ Some cached libraries may be in conflict. Launch safemode shortcut just one time
 
 
 ##### How to increase the JVM memory size ?
+
 To increase your JVM memory size, you must change the -Xmx memory value.
 
 Below is an example to use OrbisGIS with 1024 mo.
 
 If you are using the jar with all dependencies, run it with :
 
+```
 java -jar -Xmx1024m orbisgis_jar_name.jar
+```
 
 or modify the .sh fil for Linux or the .bat for Windows :
 
+```
 java -Xmx1024M -jar orbisgis_jar_name.jar $*
-
-- See more at: http://www.orbisgis.org/documentation/faq/#sthash.Je2KKT01.dpuf
+```
