@@ -17,7 +17,11 @@ For former user docs, please consult the [support section](http:///www.orbisgis.
   * [Jenkins server](http://jenkins.orbisgis.org)
   * [Travis](https://travis-ci.org/orbisgis/orbisgis)
 
-#### Some caracteristics
+
+***
+
+
+#### Additional informations
 
 - Registered date : 22/12/2007
 - Langage of development : 100% Java
