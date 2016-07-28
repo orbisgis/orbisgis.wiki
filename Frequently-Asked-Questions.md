@@ -31,8 +31,12 @@ Some cached libraries may be in conflict. Launch safemode shortcut *(orbisgis_sa
 #### How to connect to PostGIS instead of default embedded database ?
 
 In the workspace selection screen click on 'Customize your database'. In the JDBC URL type the following url:
+
 jdbc:postgresql://SERVER_DOMAIN:PORT/DATABASE
+
 SERVER_DOMAIN : IP adress or domain name of the database (ex: localhost)
+
 PORT: Port number of database (default 5432)
+
 DATABASE: database name
 
