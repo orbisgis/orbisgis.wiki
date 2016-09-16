@@ -26,7 +26,7 @@ For former user docs, please consult the [support section](http:///www.orbisgis.
 - Registered date : 22/12/2007
 - Langage of development : 100% Java
 - Licence : GPL v3
-- Supported OS : Linux, Windows and iOS
+- Supported OS : Linux, Windows and Mac OS
 - Installation requirement : at least Java 7
 
 
